@@ -1,0 +1,44 @@
+# Discogs username. Optional: if omitted, the username is read from the token
+# identity. Set DISCOGS_USERNAME in the environment or in .env instead.
+# username = "your_discogs_username"
+
+# The token is never read from this file. Put DISCOGS_TOKEN in .env (see
+# .env.example) or export it in your shell.
+
+# Collection folder: id or name. Folder 1 is "Uncategorized".
+# List folders with: python3 lp.py --list-folders
+folder = 1
+
+# Also add each new release to the wantlist? The wantlist is Discogs' "to buy"
+# list and can send marketplace notifications. See README.
+wantlist = true
+
+# Add one pressing per album (grouped by Discogs master release) instead of
+# every pressing.
+one_per_album = true
+
+# Which pressing to pick when one_per_album = true:
+#   "most_owned" = version with the most owners (usually easiest to buy)
+#   "earliest"   = first pressing
+pick = "most_owned"
+
+# Skip unofficial/bootleg releases.
+include_unofficial = false
+
+# Optional: only consider releases from these countries. Empty = all countries.
+countries = []
+
+# Optional: cap the number of albums per artist (0 = no cap).
+max_per_artist = 0
+
+# Artists to follow. Bare names are resolved through Discogs artist search.
+# The inline-table form pins an explicit Discogs artist id, which avoids
+# similarly named artists. Find more ids with:
+#   python3 lp.py --find-artist "Artist Name"
+artists = [
+  { name = "Racionais MC's", id = 131139 },
+  { name = "Liniker", id = 6157015 },
+  { name = "Gloria Groove", id = 6005300 },
+  { name = "Legião Urbana", id = 264082 },
+  { name = "Cazuza", id = 336607 },
+]

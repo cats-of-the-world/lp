@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+
+# Local secrets: never commit
+.env
+.env.*
+!.env.example
