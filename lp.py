@@ -28,7 +28,7 @@ from typing import Any
 
 API_BASE = "https://api.discogs.com"
 WEB_BASE = "https://www.discogs.com"
-USER_AGENT = "lp-collection-script/1.0 +https://github.com/era/lp"
+USER_AGENT = "lp-collection-script/1.0 +https://github.com/cats-of-the-world/lp"
 DEFAULT_MIN_INTERVAL = 1.05  # Discogs allows 60 authenticated requests/minute
 PER_PAGE = 100
 MAX_PAGES = 100  # Discogs search stops at page 100
