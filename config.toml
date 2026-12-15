@@ -41,4 +41,7 @@ artists = [
   { name = "Gloria Groove", id = 6005300 },
   { name = "Legião Urbana", id = 264082 },
   { name = "Cazuza", id = 336607 },
+  { name = "Barão Vermelho", id = 253025 },
+  { name = "Bezerra da Silva", id = 392426 },
+  { name = "Adoniran Barbosa", id = 398762 },
 ]
